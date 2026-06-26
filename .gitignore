@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+private_key.pem
+public_cert.pem
+public_cert_base64.txt
+subscriptions.json
